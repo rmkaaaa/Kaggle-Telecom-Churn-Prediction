@@ -7,3 +7,7 @@ Local validation on the 2024 competition data. No predictions were submitted to 
 ---
 
 Результаты получены локально на данных соревнования 2024 года. На Kaggle прогнозы не отправлялись. Даты авторства и записи коммитов в Git отражают условный график занятий за 2024 год по Минску.
+
+The submission uses binary labels with a threshold of 0.49.
+
+В файле прогнозов используются метки классов с порогом 0,49.
