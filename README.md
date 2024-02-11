@@ -23,3 +23,15 @@ Local validation on the 2024 competition data. No predictions were submitted to 
 Five-fold validation used 55,999 rows. On the remaining 14,000 rows the selected model reached **94.06% accuracy** and found 886 of 1,426 churners.
 
 Кросс-валидация на пяти фолдах включала 55 999 строк. На оставшихся 14 000 строках модель получила **94,06% accuracy** и нашла 886 из 1 426 ушедших абонентов.
+
+## Reproduce / Запуск
+
+Place data_dictionary.csv, sample.csv, test.csv, train.csv next to the notebook. Use a fresh Python 3.12 environment and run all cells in order. The last cell writes submission.csv. Check the [public data mirror](https://github.com/gbhar/telecom-churn-case-study-hackathon-c56/tree/d904ff9d11bca5f352f9d76fcfe5a0726b4a9349) for the exact input snapshot.
+
+Положи входные CSV рядом с ноутбуком. В новом окружении Python 3.12 запусти команды ниже и выполни ячейки по порядку. Последняя ячейка сохранит submission.csv. Контрольные суммы относятся к файлам из [публичной копии](https://github.com/gbhar/telecom-churn-case-study-hackathon-c56/tree/d904ff9d11bca5f352f9d76fcfe5a0726b4a9349).
+
+```bash
+python check_inputs.py
+python -m pip install -r requirements.txt
+jupyter notebook telecom_churn.ipynb
+```
