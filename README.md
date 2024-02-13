@@ -2,11 +2,11 @@
 
 [Kaggle](https://www.kaggle.com/competitions/telecom-churn-case-study-hackathon-c56) · [Notebook](telecom_churn.ipynb)
 
-Local validation on the 2024 competition data. No predictions were submitted to Kaggle. Both Git author and committer dates follow a reconstructed study schedule for 2024 (UTC+3).
+Local validation on the 2024 competition data. No predictions were submitted to Kaggle.
 
 ---
 
-Результаты получены локально на данных соревнования 2024 года. На Kaggle прогнозы не отправлялись. Даты авторства и записи коммитов в Git отражают условный график занятий за 2024 год по Минску.
+Результаты получены локально на данных соревнования 2024 года. На Kaggle прогнозы не отправлялись.
 
 ## Results / Результаты
 
@@ -35,3 +35,11 @@ python check_inputs.py
 python -m pip install -r requirements.txt
 jupyter notebook telecom_churn.ipynb
 ```
+
+## Checks / Проверки
+
+Run `python check_submission.py` after the notebook to check IDs and predictions. The holdout is a random stratified split. Performance on new time periods may differ.
+
+После ноутбука запусти `python check_submission.py` для проверки идентификаторов и прогнозов. Отложенная выборка случайная, со стратификацией. На данных за другой период качество может измениться.
+
+Git author and committer dates were reconstructed retrospectively to reflect a 2024 study schedule.
